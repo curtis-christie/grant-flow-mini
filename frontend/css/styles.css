@@ -1,0 +1,37 @@
+/* ======================================================
+  GrantFlow Mini
+  styles.css
+
+  Purpose:
+  Small custom styles layered on top of Bootstrap.
+====================================================== */
+
+body {
+  background: #f8f9fa;
+}
+
+.card {
+  border: 0;
+}
+
+.table td,
+.table th {
+  white-space: nowrap;
+}
+
+.badge-status {
+  min-width: 6rem;
+}
+
+/* ======================================================
+  Review Dashboard
+====================================================== */
+
+.nav-pills .nav-link {
+  font-weight: 600;
+}
+
+#reviewPanel {
+  position: sticky;
+  top: 1rem;
+}
